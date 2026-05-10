@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #121114;
+    --accent: #000000; 
+    --accent-foreground: #ffffff;
+    --card: #f9fafb;
+    --card-foreground: #121114;
+    --muted: #f3f4f6;
+    --muted-foreground: #6b7280;
+  }
+
+  .dark {
+    --background: #121114;
+    --foreground: #f3f4f6;
+    --accent: #ffffff;
+    --accent-foreground: #000000;
+    --card: #1f1e24;
+    --card-foreground: #f3f4f6;
+    --muted: #27272a;
+    --muted-foreground: #a1a1aa;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
